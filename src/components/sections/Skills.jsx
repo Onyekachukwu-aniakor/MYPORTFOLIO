@@ -24,10 +24,13 @@ const Skills = () => {
         ].filter(Boolean),
         'Backend & APIs': [
              skills.find((s)=>s.name ==='Node.js'),
+             skills.find((s)=>s.name ==='PHP'),
+             skills.find((s)=>s.name ==='Laravel'),
              skills.find((s)=>s.name ==='Express.js'),
              skills.find((s)=>s.name ==='REST APIs'),
              skills.find((s)=>s.name ==='Mongodb'),
-             skills.find((s)=>s.name ==='Postgresql')
+             skills.find((s)=>s.name ==='Postgresql'),
+             skills.find((s)=>s.name ==='MySQL')
 
         ].filter(Boolean),
         'Frameworks & Others ': [

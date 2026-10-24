@@ -1,5 +1,5 @@
 import { Code2, Sparkles, Sparkle } from 'lucide-react'
-import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiWordpress, SiCanva, SiVite, SiHtml5 } from 'react-icons/si';
+import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiWordpress, SiCanva, SiVite, SiHtml5,SiPhp, SiLaravel } from 'react-icons/si';
 import { PERSONAL_INFO} from '../../utils/constants';
 import FadeIn from '../animations/FadeIn';
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
@@ -12,6 +12,8 @@ const About = () => {
         {name:'JavaScript', icon: SiJavascript, color:'#3178c6'},
         {name:'Node.js', icon: SiNodedotjs, color:'#339933'},
         {name:'Express.js', icon: SiExpress, color:'#339933'},
+        {name:'PHP', icon: SiPhp, color:'#339933'},
+        {name:'Laravel', icon: SiLaravel, color:'#339933'},
         {name:'Redux', icon: SiRedux, color:'#339933'},
         {name:'Zustand', icon: SiRedux, color:'#339933'},
         {name:'Github', icon: SiGithub, color:'#339933'},

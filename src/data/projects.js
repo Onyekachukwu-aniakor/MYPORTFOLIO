@@ -111,6 +111,17 @@ export const projects = [
         demoUrl: ' https://frontend-bshr.onrender.com',
         //githubUrl: 'http://github.com'
     },
+    {
+        id: 15,
+        title : 'HR Management System',
+        description: 'Full stack employee management system',
+        image: '/images2/projects/project15.png',
+        category: 'Full Stack PHP',
+        technologies : ['PHP','Laravel-13','React', 'MySQL'],
+       // metrics: '40% increase in conversion',
+        demoUrl: ' https://hrmanagement-smjooj.laravel.cloud/dashboard',
+        //githubUrl: 'http://github.com'
+    },
     
     {
         id: 8,
@@ -148,4 +159,4 @@ export const projects = [
     
 ];
 
-export const categories = ['All','Frontend', 'WordPress', 'Full Stack MERN', 'Full Stack PERN'];
+export const categories = ['All','Frontend', 'WordPress', 'Full Stack MERN', 'Full Stack PERN', 'Full Stack PHP'];

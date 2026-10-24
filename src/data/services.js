@@ -10,7 +10,7 @@ export const services = [
         id: 3,
         icon: 'Layout',
         title:'Backend Development',
-        description : 'Building amazing and fuctional backend with Node js, Express js, Mongodb, Postgresql & RESTful APIs '
+        description : 'Building amazing and fuctional backend with Node js, Express js,PHP,Laravel-13, Mongodb,Mysql, Postgresql & RESTful APIs '
     },
     {
         id: 2,

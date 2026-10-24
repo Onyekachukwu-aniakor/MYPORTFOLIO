@@ -37,7 +37,14 @@ export const skills = [
         experience : '2+ years'
     },
     {
-        id: 5,
+        id: 19,
+        name: 'PHP',
+        icon: 'Server',
+        level: 'Advanced',
+        experience : '2+ years'
+    },
+    {
+        id: 20,
         name: 'Express.js',
         icon: 'Server',
         level: 'Advanced',
@@ -93,6 +100,13 @@ export const skills = [
         experience : '2+ years'
     },
     {
+        id: 21,
+        name: 'MySQL',
+        icon: 'Database',
+        level: 'Advanced',
+        experience : '2+ years'
+    },
+    {
         id: 13,
         name: 'Vite',
         icon: 'Rocket',
@@ -135,7 +149,7 @@ export const skills = [
         experience : '1+ years'
     },
     {
-        id: 17,
+        id: 18,
         name: 'Adobe Creative Suite',
         icons: 'FileType',
         level: 'Intermediate',
