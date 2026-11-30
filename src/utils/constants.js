@@ -1,6 +1,6 @@
 export const PERSONAL_INFO = {
     name: 'Aniakor Onyekachukwu Reuben',
-    title: 'Software Developer',
+    title: 'AI-driven Software Developer',
     email: 'carlosaniakorchukwu@gmail.com',
     location: 'Brierley Hill, Dudley, UK',
     tagline : 'Crafting seamless digital experience with modern technologies',
