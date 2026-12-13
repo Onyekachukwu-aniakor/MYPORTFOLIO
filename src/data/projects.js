@@ -108,7 +108,7 @@ export const projects = [
         category: 'Full Stack MERN',
         technologies : ['React','Express js', 'Node js','Mongodb'],
        // metrics: '40% increase in conversion',
-        demoUrl: ' https://frontend-bshr.onrender.com',
+        demoUrl: ' https://mern-stack-auth-puce.vercel.app',
         //githubUrl: 'http://github.com'
     },
     {
