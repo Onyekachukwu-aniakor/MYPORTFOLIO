@@ -9,7 +9,7 @@ export const projects = [
         category: 'Full Stack MERN',
         technologies : ['React', 'Node js','Express js','Mongodb'],
         //metrics: '40% increase in conversion',
-        demoUrl: ' https://expense-tracker-five-nu-14.vercel.app/',
+        demoUrl: ' https://expense-tracker-app-jet-omega.vercel.app',
         //githubUrl: 'http://github.com'
     },
     {
