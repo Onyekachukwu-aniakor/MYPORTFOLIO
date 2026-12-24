@@ -119,7 +119,7 @@ export const projects = [
         category: 'Full Stack PHP',
         technologies : ['PHP','Laravel-13','React', 'MySQL'],
        // metrics: '40% increase in conversion',
-        demoUrl: ' https://hrmanagement-smjooj.laravel.cloud/dashboard',
+        demoUrl: ' https://hr-management-fawn-xi.vercel.app/dashboard',
         //githubUrl: 'http://github.com'
     },
     
