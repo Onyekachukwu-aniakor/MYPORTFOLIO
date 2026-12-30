@@ -125,10 +125,10 @@ export const projects = [
     {
         id: 15,
         title : 'HR Management System',
-        description: 'Full stack employee management system',
+        description: 'An HR system for attendance, leave requests and printable payslips, with separate access for admins, HR, managers and employees.',
         image: '/images2/projects/project15.webp',
         category: 'Full Stack PHP',
-        technologies : ['PHP','Laravel-13','React', 'MySQL'],
+        technologies : ['PHP','Laravel-13','React','TypeScript', 'MySQL'],
        // metrics: '40% increase in conversion',
         demoUrl: ' https://hr-management-fawn-xi.vercel.app/dashboard',
         //githubUrl: 'http://github.com'
