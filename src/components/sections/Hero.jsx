@@ -1,6 +1,6 @@
 
 import {Star, ChevronDown} from 'lucide-react';
-import {SiReact, SiNodedotjs, SiTailwindcss,SiMongodb,SiPostgresql, SiWordpress} from 'react-icons/si';
+import {SiReact, SiNodedotjs, SiTailwindcss,SiMongodb,SiPostgresql} from 'react-icons/si';
 import { PERSONAL_INFO,STATS } from '../../utils/constants';
 import { Link } from 'react-router';
 import FadeIn from '../animations/FadeIn';
@@ -29,7 +29,7 @@ const Hero = () => {
               </h1>
             </FadeIn>
             <FadeIn delay={200}>
-              <p className='text-lg text-white max-w-[550px] '>I'm an experienced AI-driven software developer with keen interest in generating inventive solutions, and  committed  to advancing business expansion through the integration of technology. I have successfully delivered fully operational full stack applications with AI agents (Claude & Codex), and with coding. I have over two years of experience in full-stack web development and WordPress customization. My core proficiency lies in creating APIs and constructing service architectures. I consistently strive to acquire new technologies to enhance my expertise and remain at the forefront of my field. I am an enthusiastic learner and a collaborative team player, possessing a rigorous attention to detail and design.</p>
+              <p className='text-lg text-white max-w-[550px] '>I'm an experienced AI-driven software developer with keen interest in generating inventive solutions, and  committed  to advancing business expansion through the integration of technology. I have successfully delivered fully operational full stack applications with AI agents (Claude & Codex), and with coding. I have over two years of experience in full-stack web development. My core proficiency lies in creating APIs and constructing service architectures. I consistently strive to acquire new technologies to enhance my expertise and remain at the forefront of my field. I am an enthusiastic learner and a collaborative team player, possessing a rigorous attention to detail and design.</p>
 
             </FadeIn>
             <FadeIn delay={300}>
@@ -92,9 +92,6 @@ const Hero = () => {
                       </div>
                       <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
                         <SiMongodb className='w-full h-full text-green-400'/>
-                      </div>
-                      <div className="w-6 h-6 flex items-center justify-center hover:scale-110 transition-transform duration-300">
-                        <SiWordpress className='w-full h-full text-green-400'/>
                       </div>
                     </div>
                   </FadeIn>
