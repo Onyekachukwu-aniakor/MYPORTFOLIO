@@ -4,7 +4,7 @@ export const testimonials = [
         name: 'Obinna Kenechukwu',
         role: 'CTO',
         company : 'TechStart',
-        image: '/images2/projects/project3.png',
+        image: '/images2/projects/project3.webp',
         quote: 'Outstanding work',
         rating: 5
 
@@ -14,7 +14,7 @@ export const testimonials = [
         name: 'Obinna Kenechukwu',
         role: 'CTO',
         company : 'TechStart',
-        image: '/images2/projects/project4.png',
+        image: '/images2/projects/project4.webp',
         quote: 'Outstanding work',
         rating: 5
 
@@ -24,7 +24,7 @@ export const testimonials = [
         name: 'Obinna Kenechukwu',
         role: 'CTO',
         company : 'TechStart',
-        image: '/images2/projects/project2.png',
+        image: '/images2/projects/project2.webp',
         quote: 'Outstanding work',
         rating: 5
 
@@ -34,7 +34,7 @@ export const testimonials = [
         name: 'Obinna Kenechukwu',
         role: 'CTO',
         company : 'TechStart',
-        image: '/images2/projects/project5.png',
+        image: '/images2/projects/project5.webp',
         quote: 'Outstanding work',
         rating: 5
 
@@ -44,7 +44,7 @@ export const testimonials = [
         name: 'Obinna Kenechukwu',
         role: 'CTO',
         company : 'TechStart',
-        image: '/images2/projects/project6.png',
+        image: '/images2/projects/project6.webp',
         quote: 'Outstanding work',
         rating: 5
 
@@ -54,7 +54,7 @@ export const testimonials = [
         name: 'Obinna Kenechukwu',
         role: 'CTO',
         company : 'TechStart',
-        image: '/images2/projects/project1.png',
+        image: '/images2/projects/project1.webp',
         quote: 'Outstanding work',
         rating: 5
 

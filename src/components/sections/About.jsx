@@ -1,4 +1,4 @@
-import { Code2, Sparkles, Sparkle, CodeXml } from 'lucide-react'
+import { Code2, Sparkles, Sparkle, CodeXml, Download } from 'lucide-react'
 import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiWordpress, SiCanva, SiVite, SiHtml5,SiPhp, SiLaravel } from 'react-icons/si';
 import { PERSONAL_INFO} from '../../utils/constants';
 import FadeIn from '../animations/FadeIn';
@@ -18,12 +18,12 @@ const About = () => {
         {name:'Laravel', icon: SiLaravel, color:'#339933'},
         {name:'Redux', icon: SiRedux, color:'#339933'},
         {name:'Zustand', icon: SiRedux, color:'#339933'},
-        {name:'Github', icon: SiGithub, color:'#339933'},
+        {name:'GitHub', icon: SiGithub, color:'#339933'},
         {name:'Vite', icon: SiVite, color:'#339933'},
-        {name:'Html5', icon: SiHtml5, color:'#339933'},
-        {name:'Tailwindcss', icon: SiTailwindcss, color:'#06b6d4'},
-        {name:'Postgresql', icon: SiPostgresql, color:'#339933'},
-        {name:'Mongodb', icon: SiMongodb, color:'#47a248'},
+        {name:'HTML5', icon: SiHtml5, color:'#339933'},
+        {name:'Tailwind CSS', icon: SiTailwindcss, color:'#06b6d4'},
+        {name:'PostgreSQL', icon: SiPostgresql, color:'#339933'},
+        {name:'MongoDB', icon: SiMongodb, color:'#47a248'},
         {name:'Canva', icon: SiCanva, color:'#47a248'},
     ]
   return (
@@ -47,7 +47,7 @@ const About = () => {
                         </FadeIn>
                         <FadeIn delay={100}>
                             <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>
-                                Crafting digital experience that matters
+                                Crafting digital experiences that matter
                             </h1>
                         </FadeIn>
                         <FadeIn delay={200}>
@@ -76,15 +76,13 @@ const About = () => {
                             ))}
                         </div> */}
                     </FadeIn>
-                   {/*  <FadeIn delay={400}>
-                        <button onClick={()=>window.open(PERSONAL_INFO.resume, '_blank') }
-                            className='inline-flex gap-1 px-2 transition-all duration-300 w-fit items-center bg-white hover:bg-gray-300 text-black rounded-lg py-1.5 tracking-tight'>
+                    <FadeIn delay={400}>
+                        <a href={PERSONAL_INFO.resume} download='Onyekachukwu-Aniakor-CV.pdf'
+                            className='group inline-flex gap-1 px-2 transition-all duration-300 w-fit items-center bg-white hover:bg-gray-300 text-black rounded-lg py-1.5 tracking-tight'>
                                 <Download className='w-5 h-5 group-hover:translate-y-0.5 transition-transform duration-300'/>
-                                Download Resume
-
-                        </button>
-
-                    </FadeIn> */}
+                                Download CV
+                        </a>
+                    </FadeIn>
                 </div>
                 {/* Right Column info grid */}
                 <FadeIn delay={200}>
@@ -151,7 +149,7 @@ const About = () => {
                 <div className="flex flex-col items-center gap-4">
                     <div className="text-center">
                         <h3 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'> Tech Stack {/* & Expertise */}</h3>
-                        <p className='text-xl font-normal text-white mb-2'> Technologies i work with to build amazing products</p>
+                        <p className='text-xl font-normal text-white mb-2'> Technologies I work with to build amazing products</p>
                     </div>
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-4 w-full max-w-4xl">
                        { skills.map((skill, index)=>(

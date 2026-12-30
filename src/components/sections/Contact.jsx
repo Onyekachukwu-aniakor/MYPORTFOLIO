@@ -76,8 +76,8 @@ const Contact = () => {
                         <MessageSquare className='w-5 h-5 text-green-400'/>
                         <span className='leading-relaxed text-green-400 tracking-wider'>Get In Touch</span>
                     </div>
-                    <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Lets Work Together</h1>
-                    <p className='text-lg  max-w-2xl mx-auto'>Have a project in mind? Lets discuss how we can bring your ideas to reality</p>
+                    <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Let's Work Together</h1>
+                    <p className='text-lg  max-w-2xl mx-auto'>Have a project in mind? Let's discuss how we can bring your ideas to reality</p>
                 </div>
 
             </FadeIn>

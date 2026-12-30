@@ -28,8 +28,8 @@ const Skills = () => {
              skills.find((s)=>s.name ==='Laravel'),
              skills.find((s)=>s.name ==='Express.js'),
              skills.find((s)=>s.name ==='REST APIs'),
-             skills.find((s)=>s.name ==='Mongodb'),
-             skills.find((s)=>s.name ==='Postgresql'),
+             skills.find((s)=>s.name ==='MongoDB'),
+             skills.find((s)=>s.name ==='PostgreSQL'),
              skills.find((s)=>s.name ==='MySQL'),
              skills.find((s)=>s.name ==='Claude')
 
@@ -37,8 +37,8 @@ const Skills = () => {
         'Frameworks & Others ': [
              skills.find((s)=>s.name ==='Git & Version Control'),
              skills.find((s)=>s.name ==='Vite'),
-             skills.find((s)=>s.name ==='Boostrap'),
-             skills.find((s)=>s.name ==='JQuery'),
+             skills.find((s)=>s.name ==='Bootstrap'),
+             skills.find((s)=>s.name ==='jQuery'),
              //skills.find((s)=>s.name ==='Adobe Illustrator'),
              //skills.find((s)=>s.name ==='Adobe Photoshop'),
              skills.find((s)=>s.name ==='Responsive Design')

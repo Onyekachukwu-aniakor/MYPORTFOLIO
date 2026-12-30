@@ -3,13 +3,13 @@ export const PERSONAL_INFO = {
     title: ' Software Developer - AI, Web, Automation',
     email: 'carlosaniakorchukwu@gmail.com',
     location: 'Tipton UK',
-    tagline : 'Crafting seamless digital experience with modern technologies',
+    tagline : 'Crafting seamless digital experiences with modern technologies',
     resume: '/resume.pdf',
-    bio: 'I’m  a software developer with hands-on experience building AI agents. I create digital products that are useful, reliable and easy to use, from the interface people see to the systems running behind it. '
+    bio: 'I’m a software developer with hands-on experience building AI agents. I create digital products that are useful, reliable and easy to use, from the interface people see to the systems running behind it. '
 };
 
 export const SOCILA_LINKS = {
-    //github: 'https://github.com',
+    github: 'https://github.com/Onyekachukwu-aniakor',
     linkedin : 'https://linkedin.com/in/onyekachukwu-reuben-aniakor-b656b640a/',
     twitter : 'https://twitter.com/@mimito042',
     whatsapp: 'https://wa.me/447526000296'

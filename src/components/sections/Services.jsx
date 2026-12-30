@@ -28,7 +28,7 @@ const Services = () => {
                             <span className='leading-relaxed text-green-400 tracking-wider'>What I Offer</span>
                         </div>
                         <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Built for innovation. Designed for results</h1>
-                        <p className='text-lg  max-w-2xl mx-auto'> Comprehensive solutions to tranform your ideas into exceptional digital experience</p>
+                        <p className='text-lg  max-w-2xl mx-auto'> Comprehensive solutions to transform your ideas into exceptional digital experiences</p>
                     </div>
                 </FadeIn>
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-1 mb-2 tracking-tighter leading-tight">

@@ -10,7 +10,7 @@ export const skills = [
     },
     {
         id: 2,
-        name: 'Mongodb',
+        name: 'MongoDB',
         icon: 'Database',
         level: 'Advanced',
         experience : '2+ years'
@@ -94,7 +94,7 @@ export const skills = [
     },
     {
         id: 12,
-        name: 'Postgresql',
+        name: 'PostgreSQL',
         icon: 'Database',
         level: 'Advanced',
         experience : '2+ years'
@@ -122,14 +122,14 @@ export const skills = [
     },
     {
         id: 14,
-        name: 'JQuery',
+        name: 'jQuery',
         icon: 'JQuery',
         level: 'Intermediate',
         experience : '1+ years'
     },
     {
         id: 15,
-        name: 'Boostrap',
+        name: 'Bootstrap',
         icon: 'Boostrap',
         level: 'Advanced',
         experience : '1+ years'

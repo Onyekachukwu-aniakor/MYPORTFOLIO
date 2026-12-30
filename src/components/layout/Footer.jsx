@@ -89,7 +89,7 @@ const Footer = () => {
         <FadeIn delay={300}>
           <div className="pt-2 border-t border-white/20">
             <div className="flex flex-col md:flex-row items-center justify-center">
-              <p className='text-white/90 text-sm'> @{new Date().getFullYear()}{PERSONAL_INFO.name}. <span className=''>All rights reserved</span></p>
+              <p className='text-white/90 text-sm'> © {new Date().getFullYear()} {PERSONAL_INFO.name}. <span className=''>All rights reserved</span></p>
               {/* <p className=''>Built with <Heart className=''/></p> */}
             </div>
           </div>

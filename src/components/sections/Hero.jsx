@@ -5,7 +5,7 @@ import { PERSONAL_INFO,STATS } from '../../utils/constants';
 import { Link } from 'react-router';
 import FadeIn from '../animations/FadeIn';
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground'
-import image from '../../assets/images/myimage.png'
+import image from '../../assets/images/myimage.webp'
 
 const Hero = () => {
   return (
@@ -29,7 +29,7 @@ const Hero = () => {
               </h1>
             </FadeIn>
             <FadeIn delay={200}>
-              <p className='text-lg text-white max-w-[550px] '>I'm an experienced AI-driven software developer with keen interest in generating inventive solutions, and  committed  to advancing business expansion through the integration of technology. I have successfully delivered fully operational full stack applications with AI-agents(Claude & Codex), and with coding. I have over two years of experience in full-stack web development and WordPress customization. My core proficiency lies in creating APIs and constructing service architectures. I consistently strive to acquire new technologies to enhance my expertise and remain at the forefront of my field. I am an enthusiastic learner and a collaborative team player, possessing a rigorous attention to detail and design</p>
+              <p className='text-lg text-white max-w-[550px] '>I'm an experienced AI-driven software developer with keen interest in generating inventive solutions, and  committed  to advancing business expansion through the integration of technology. I have successfully delivered fully operational full stack applications with AI agents (Claude & Codex), and with coding. I have over two years of experience in full-stack web development and WordPress customization. My core proficiency lies in creating APIs and constructing service architectures. I consistently strive to acquire new technologies to enhance my expertise and remain at the forefront of my field. I am an enthusiastic learner and a collaborative team player, possessing a rigorous attention to detail and design.</p>
 
             </FadeIn>
             <FadeIn delay={300}>
