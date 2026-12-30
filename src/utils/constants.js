@@ -1,11 +1,11 @@
 export const PERSONAL_INFO = {
     name: 'Aniakor Onyekachukwu Reuben',
-    title: 'AI-driven Software Developer',
+    title: ' Software Developer - AI, Web, Automation',
     email: 'carlosaniakorchukwu@gmail.com',
-    location: 'Brierley Hill, Dudley, UK',
+    location: 'Tipton UK',
     tagline : 'Crafting seamless digital experience with modern technologies',
     resume: '/resume.pdf',
-    bio: 'I’m a software developer with experience in  React, Node/Express, Php/Laravel-13 and WordPress development. I have built responsive, user-friendly websites and web applications with a focus on clean code, performance, and modern UI/UX practices.'
+    bio: 'I’m  a software developer with hands-on experience building AI agents. I create digital products that are useful, reliable and easy to use, from the interface people see to the systems running behind it. '
 };
 
 export const SOCILA_LINKS = {

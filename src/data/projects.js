@@ -2,6 +2,61 @@
 
 export const projects = [
     {
+        id: 16,
+        title : 'Expense-Tracker ',
+        description: 'This project will help companies control spending before it gets out of hand, not after the month closes.',
+        image: '/images2/projects/project16.png',
+        category: 'AI Projects',
+        technologies : ['AI Agent-Claude'],
+        //metrics: '40% increase in conversion',
+        demoUrl: ' https://ai-expense-tracker-mu-pied.vercel.app/dashboard',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 17,
+        title : 'Multimodal Agentic RAG',
+        description: "It's a website where companies upload their own files (documents of any format, images, audio recordings and videos) and then ask questions about them in plain English.",
+        image: '/images2/projects/project17.png',
+        category: 'AI Projects',
+        technologies : ['AI Agent-Claude'],
+        //metrics: '40% increase in conversion',
+        demoUrl: 'https://multimodal-rag-web-seven.vercel.app/',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 18,
+        title : 'HR/Employee Managements',
+        description: 'This project provides one secure web app where employees clock in from their phones and HR manages everything from one portal.',
+        image: '/images2/projects/project18.png',
+        category: 'AI Projects',
+        technologies : ['AI Agent-Claude'],
+        //metrics: '40% increase in conversion',
+        demoUrl: ' https://hr-employee-management-tau.vercel.app/admin',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 19,
+        title : 'SentinelVision',
+        description: 'This web app detects, records and tracks people in a webcam or video file, and raises an incident when a rule is broken (zone intrusion, loitering, too many people etc).',
+        image: '/images2/projects/project19.png',
+        category: 'AI Projects',
+        technologies : ['AI Agent-Claude'],
+        //metrics: '40% increase in conversion',
+        demoUrl: ' https://sentinelvision-client.vercel.app/',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 20,
+        title : 'AI Delivery Delay Agent',
+        description: 'An AI agent that detects late deliveries, investigates the cause and prepares customer updates in five languages, with staff approval before delay updates are sent',
+        image: '/images2/projects/project20.png',
+        category: 'AI Projects',
+        technologies : ['AI Agent-Claude'],
+        //metrics: '40% increase in conversion',
+        demoUrl: ' https://delivery-delay-agent-client.vercel.app/',
+        //githubUrl: 'http://github.com'
+    },
+    {
         id: 12,
         title : 'Expense-Tracker website',
         description: 'This project helps companies to track expenses and incomes either daily, weekly, monthly or yearly',
@@ -159,4 +214,4 @@ export const projects = [
     
 ];
 
-export const categories = ['All','Frontend', 'WordPress', 'Full Stack MERN', 'Full Stack PERN', 'Full Stack PHP'];
+export const categories = ['All','AI Projects','Frontend', 'WordPress', 'Full Stack MERN', 'Full Stack PERN', 'Full Stack PHP', ];

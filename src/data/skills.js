@@ -107,6 +107,13 @@ export const skills = [
         experience : '2+ years'
     },
     {
+        id: 21,
+        name: 'Claude',
+        icon: 'Database',
+        level: 'Advanced',
+        experience : '1+ years'
+    },
+    {
         id: 13,
         name: 'Vite',
         icon: 'Rocket',
@@ -150,7 +157,7 @@ export const skills = [
     },
     {
         id: 18,
-        name: 'Adobe Creative Suite',
+        name: 'Claude',
         icons: 'FileType',
         level: 'Intermediate',
         experience : '1+ years'

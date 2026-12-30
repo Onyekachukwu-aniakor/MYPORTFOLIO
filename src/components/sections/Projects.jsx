@@ -52,6 +52,7 @@ const Projects = () => {
     'Full Stack MERN' : Code2,
     'Full Stack PERN': Code2,
     'Full Stack PHP': Code2,
+    'AI Projects':Code2,
     'Frontend': Code2
   }
   return (

@@ -1,7 +1,7 @@
 
 import {skills} from '../../data/skills'
 import * as Icons from 'lucide-react';
-import FadeIn from '../animations/FadeIn';
+import FadeIn from '../animations/FadeIn'
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
 
 
@@ -15,7 +15,7 @@ const Skills = () => {
             skills.find((s)=>s.name ==='JavaScript'),
             skills.find((s)=>s.name ==='TypeScript'),
             skills.find((s)=>s.name ==='Canva'),
-            skills.find((s)=>s.name ==='Adobe Creative Suite'),
+            skills.find((s)=>s.name ==='Claude'),
             skills.find((s)=>s.name ==='Tailwind CSS'),
             skills.find((s)=>s.name ==='Redux'),
             skills.find((s)=>s.name ==='Zustand'),
@@ -30,7 +30,8 @@ const Skills = () => {
              skills.find((s)=>s.name ==='REST APIs'),
              skills.find((s)=>s.name ==='Mongodb'),
              skills.find((s)=>s.name ==='Postgresql'),
-             skills.find((s)=>s.name ==='MySQL')
+             skills.find((s)=>s.name ==='MySQL'),
+             skills.find((s)=>s.name ==='Claude')
 
         ].filter(Boolean),
         'Frameworks & Others ': [

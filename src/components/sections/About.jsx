@@ -1,4 +1,4 @@
-import { Code2, Sparkles, Sparkle } from 'lucide-react'
+import { Code2, Sparkles, Sparkle, CodeXml } from 'lucide-react'
 import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiWordpress, SiCanva, SiVite, SiHtml5,SiPhp, SiLaravel } from 'react-icons/si';
 import { PERSONAL_INFO} from '../../utils/constants';
 import FadeIn from '../animations/FadeIn';
@@ -7,6 +7,8 @@ import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
 const About = () => {
     //SKILLS
     const skills = [
+        {name:'Claude', icon: CodeXml, color:'#61dafb'},
+        {name:'Codex', icon: CodeXml, color:'#61dafb'},
         {name:'React.js', icon: SiReact, color:'#61dafb'},
         {name:'WordPress', icon: SiWordpress, color:{background:'#000', text:'#fff'}},
         {name:'JavaScript', icon: SiJavascript, color:'#3178c6'},
@@ -37,7 +39,7 @@ const About = () => {
                             <div className="inline-flex items-center gap-2 px-5 py-1 border border-green-400 rounded-full w-fit">
                                 <Code2 className='w-5 h-5 text-green-400'/>
                                 <span className='text-sm text-green-400 font-bold'>
-                                     Software Developer
+                                     Software Developer- AI, Web, Automation
 
                                 </span>
                                 <Sparkles className='w-5 h-5 text-green-400 fill-green-400'/>
@@ -149,7 +151,7 @@ const About = () => {
                 <div className="flex flex-col items-center gap-4">
                     <div className="text-center">
                         <h3 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'> Tech Stack {/* & Expertise */}</h3>
-                        <p className='text-xl font-normal text-white mb-2'> Technologies i work with to build amazing websites</p>
+                        <p className='text-xl font-normal text-white mb-2'> Technologies i work with to build amazing products</p>
                     </div>
                     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-4 w-full max-w-4xl">
                        { skills.map((skill, index)=>(
