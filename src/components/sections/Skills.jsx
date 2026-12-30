@@ -1,6 +1,6 @@
 
 import {skills} from '../../data/skills'
-import * as Icons from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import FadeIn from '../animations/FadeIn'
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
 
@@ -80,12 +80,12 @@ const Skills = () => {
             <FadeIn delay={100}>
                 <div className="text-center mb-4">
                     <div className="inline-flex items-center gap-2 px-2 py-2 bg-green-400/30 border border-green-400/25 rounded-2xl ">
-                        <Icons.Sparkles className='w-5 h-5 text-green-400'/>
+                        <Sparkles className='w-5 h-5 text-green-400'/>
                         <span className='leading-relaxed text-green-400'>My Expertise</span>
                     </div>
-                    <h2 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>
+                    <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>
                         Skills & Technologies
-                    </h2>
+                    </h1>
                     <p className='text-lg  max-w-2xl mx-auto'>
                         A comprehensive overview of my technical skills
                     </p>
@@ -104,16 +104,12 @@ const Skills = () => {
                             </div>
                             {/* Skill List */}
                             <div className="space-y-4">
-                                {categorySkills.map((skill, skillIndex)=>{
-                                    const IconComponent = Icons[skill.icon] || Icons.Code2;
+                                {categorySkills.map((skill)=>{
                                     const proficiency = getProficiencyLevel(skill.level);
                                     return (
                                         <div className="space-y-2" key={skill.id}>
                                             <div className="flex items-center justify-between">
                                                 <div className="flex items-center gap-1">
-                                                    {/* <div className="p-2 bg-white/5 rounded-lg">
-                                                        <IconComponent className='w-4 h-4 text-green-400'/>
-                                                    </div> */}
                                                     <div className="text-sm font-medium text-white">
                                                         <div className="text-sm text-white/50">
                                                             {skill.name}

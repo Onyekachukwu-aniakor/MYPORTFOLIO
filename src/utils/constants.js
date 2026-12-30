@@ -46,18 +46,21 @@ export const ABOUT_STATS = [
 
 export const NAV_LINKS = [
     {
-        id : 'about', label : 'About'
+        id : 'home', path: '/', label : 'Home'
     },
     {
-        id : 'skills', label: 'Skills'
+        id : 'about', path: '/about', label : 'About'
     },
     {
-        id : 'projects', label: 'Projects'
+        id : 'skills', path: '/skills', label: 'Skills'
     },
     {
-        id : 'services', label : 'Services'
+        id : 'projects', path: '/projects', label: 'Projects'
     },
     {
-        id : 'contact', label : 'Contacts'
+        id : 'services', path: '/services', label : 'Services'
+    },
+    {
+        id : 'contact', path: '/contact', label : 'Contact'
     }
 ];

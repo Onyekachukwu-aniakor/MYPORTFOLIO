@@ -1,33 +1,28 @@
-
-import Navbar from './components/layout/Navbar'
+import { createBrowserRouter, RouterProvider } from 'react-router'
+import Layout from './components/layout/Layout'
 import Hero from './components/sections/Hero'
 import About from './components/sections/About'
 import Skills from './components/sections/Skills'
 import Projects from './components/sections/Projects'
 import Services from './components/sections/Services'
-//import Testimonials from './components/sections/Testimonials'
 import Contact from './components/sections/Contact'
-import Footer from './components/layout/Footer'
-//import ProjectCard from './components/ui/ProjectCard'
+import NotFound from './pages/NotFound'
 
+const router = createBrowserRouter([
+  {
+    element: <Layout/>,
+    children: [
+      { path: '/', element: <Hero/> },
+      { path: '/about', element: <About/> },
+      { path: '/skills', element: <Skills/> },
+      { path: '/projects', element: <Projects/> },
+      { path: '/services', element: <Services/> },
+      { path: '/contact', element: <Contact/> },
+      { path: '*', element: <NotFound/> },
+    ],
+  },
+]);
 
- const App = () => {
-  return (
-    <div className="min-h-screen bg-black  pb-6">
-      <Navbar/>
-
-      <main>
-        <Hero/>
-        <About/>
-        <Skills/>
-        <Projects/>
-        <Services/>
-       {/*  <Testimonials/> */}
-        <Contact/>
-      </main>
-      <Footer/>
-    </div>
-  )
-}
+const App = () => <RouterProvider router={router}/>;
 
 export default App;

@@ -4,7 +4,7 @@ import { SiGithub} from 'react-icons/si'
 import {SlSocialLinkedin} from 'react-icons/sl'
 import { RiTwitterXLine, RiDribbbleLine,  RiWhatsappFill } from 'react-icons/ri'
 import { PERSONAL_INFO, SOCILA_LINKS, NAV_LINKS } from '../../utils/constants'
-import { scrollToSection } from '../../hooks/useScrollSpy'
+import { Link } from 'react-router'
 import FadeIn from '../animations/FadeIn'
 
 const Footer = () => {
@@ -52,12 +52,12 @@ const Footer = () => {
               <ul className='space-y-2'>
                 {NAV_LINKS.map((link)=>(
                   <li key={link.id}>
-                    <button onClick={()=>scrollToSection(link.id)}
+                    <Link to={link.path}
                      className='group flex items-center gap-2 text-white/90 hover:text-green-400 transition-all duration-300'>
                       {/* w-2 h-2 USED TO CREATE BUTTONS BESIDE THE UNORDERED LIST */}
                       <div className="w-2 h-2 rounded-full bg-white/30 group-hover:bg-green-400 group-hover:w-2 transition-all duration-300"/>
                       <span className=''>{link.label}</span>
-                     </button>
+                     </Link>
                   </li>
                 ))}
               </ul>

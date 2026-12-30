@@ -1,9 +1,11 @@
 
 import {services} from '../../data/services'
-import * as Icons from 'lucide-react';
-import { Wrench } from 'lucide-react';
+import { Code2, Layout, Wrench } from 'lucide-react';
 import FadeIn from '../animations/FadeIn';
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
+
+const icons = { Layout };
+
 const Services = () => {
   return (
     <section id='services' className='relative py-2 bg-black overflow-hidden'>
@@ -25,13 +27,13 @@ const Services = () => {
                             <Wrench className='w-5 h-5 text-green-400'/>
                             <span className='leading-relaxed text-green-400 tracking-wider'>What I Offer</span>
                         </div>
-                        <h2 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Built for innovation. Designed for results</h2>
+                        <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Built for innovation. Designed for results</h1>
                         <p className='text-lg  max-w-2xl mx-auto'> Comprehensive solutions to tranform your ideas into exceptional digital experience</p>
                     </div>
                 </FadeIn>
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-1 mb-2 tracking-tighter leading-tight">
                     {services.slice(0,2).map((service, index)=>{
-                        const IconComponent = Icons [service.icon]|| Icons.Code2;
+                        const IconComponent = icons[service.icon] || Code2;
                         return(
                             <FadeIn delay={100 + index * 100} key={service.id}>
                                 <div className="group relative bg-white/5 border border-white/10 rounded-2xl p-2 hover:border-green-400 transition-all duration-300 h-full flex flex-col ">
@@ -53,7 +55,7 @@ const Services = () => {
                 </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-1 tracking-tighter leading-tight">
                     {services.slice(2).map((service,index)=>{
-                         const IconComponent = Icons [service.icon]|| Icons.Code2;
+                         const IconComponent = icons[service.icon] || Code2;
                          return(
                             <FadeIn key={service.id} delay={300 + index * 100} >
                                 <div className="group relative bg-white/5 border border-white/10 rounded-2xl p-2 hover:border-green-400 transition-all duration-300 h-full flex flex-col">

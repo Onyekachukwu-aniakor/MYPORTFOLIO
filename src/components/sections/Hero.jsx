@@ -2,7 +2,7 @@
 import {Star, ChevronDown} from 'lucide-react';
 import {SiReact, SiNodedotjs, SiTailwindcss,SiMongodb,SiPostgresql, SiWordpress} from 'react-icons/si';
 import { PERSONAL_INFO,STATS } from '../../utils/constants';
-import { scrollToSection } from '../../hooks/useScrollSpy';
+import { Link } from 'react-router';
 import FadeIn from '../animations/FadeIn';
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground'
 import image from '../../assets/images/myimage.png'
@@ -33,13 +33,13 @@ const Hero = () => {
 
             </FadeIn>
             <FadeIn delay={300}>
-              <button onClick={()=> scrollToSection('contact')}
+              <Link to='/contact'
                 className='inline-flex gap-0 items-center mb-10 group-only:'>
                   <div className="relative z-10 bg-white text-[#212121] rounded-full px-3 py-1 text-base font-medium border border-white mt-3 leading-tight ">
                     Get In Touch
                   </div>
 
-              </button>
+              </Link>
 
             </FadeIn>
 
@@ -108,11 +108,10 @@ const Hero = () => {
         </div>
       </div>
       {/* Scroll indicator */}
-      <button className='absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce'
-      onClick={()=>scrollToSection('about')}>
+      <Link to='/about' aria-label='Go to About page' className='absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce'>
         <ChevronDown className='w-8 h-8 text-green-400'/>
 
-      </button>
+      </Link>
       
       </section>
   )

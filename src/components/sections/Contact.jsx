@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import {Mail, MapPin,Send,MessageSquare} from 'lucide-react'
 import { SiGithub} from 'react-icons/si'
 import {SlSocialLinkedin} from 'react-icons/sl'
@@ -7,40 +7,6 @@ import { PERSONAL_INFO, SOCILA_LINKS } from '../../utils/constants'
 import FadeIn from '../animations/FadeIn'
 
 const Contact = () => {
-const [result, setResult] = React.useState("");
-
-  const onSubmit = async (event) => {
-    event.preventDefault();
-    setResult("Sending....");
-    const formData = new FormData(event.target);
-
-    formData.append("access_key", "2281141b-329b-4cd6-af97-83a24006d955");
-
-    const response = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      body: formData
-    });
-
-    const data = await response.json();
-
-    if (data.success) {
-      setResult("Form Submitted Successfully");
-      setStatus({type:'success', message:"Message sent successfully! I will get back to you soon! Thanks"});
-        setFormData({name:'', email:'', message:''});
-        setTimeout (()=>setStatus({type:'', message:''}), 5000);
-      event.target.reset();
-    } else {
-      console.log("Error", data);
-      setResult(data.message);
-      
-    }
-  };
-
-
-
-
-// Webform Ends Here
-
     const [formData, setFormData]= useState({
         name:'',
         email:'',
@@ -48,18 +14,18 @@ const [result, setResult] = React.useState("");
     });
 
     const [status, setStatus] = useState({  type:'', message:''});
+    const [isSending, setIsSending] = useState(false);
 
     const handleChange = (e)=>{
-        
         setFormData({
             ...formData, [e.target.name]: e.target.value
         });
     };
 
-    const handleSubmit = (e)=>{
+    const handleSubmit = async (e)=>{
         e.preventDefault();
-        if(!formData.name || !formData.email || !formData.message){
-            setStatus({type:'error', message:'please fill in the required fields'})
+        if(!formData.name.trim() || !formData.email.trim() || !formData.message.trim()){
+            setStatus({type:'error', message:'Please fill in the required fields'})
             return;
         }
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -67,9 +33,28 @@ const [result, setResult] = React.useState("");
             setStatus({type:'error', message:'Please enter a valid email'})
             return;
         }
-        setStatus({type:'success', message:"Message sent successfully! I will get back to you soon! Thanks"});
-        setFormData({name:'', email:'', message:''});
-        setTimeout (()=>setStatus({type:'', message:''}), 5000);      
+
+        const body = new FormData(e.target);
+        body.append("access_key", "2281141b-329b-4cd6-af97-83a24006d955");
+
+        setIsSending(true);
+        setStatus({type:'', message:''});
+        try {
+            const response = await fetch("https://api.web3forms.com/submit", {
+                method: "POST",
+                body
+            });
+            const data = await response.json();
+            if(!data.success) throw new Error(data.message);
+
+            setStatus({type:'success', message:"Message sent successfully! I will get back to you soon! Thanks"});
+            setFormData({name:'', email:'', message:''});
+        } catch (error) {
+            console.error("Contact form error", error);
+            setStatus({type:'error', message:`Sorry, your message could not be sent. Please email me at ${PERSONAL_INFO.email}`});
+        } finally {
+            setIsSending(false);
+        }
     };
     const socialIcons ={
         github : SiGithub,
@@ -91,7 +76,7 @@ const [result, setResult] = React.useState("");
                         <MessageSquare className='w-5 h-5 text-green-400'/>
                         <span className='leading-relaxed text-green-400 tracking-wider'>Get In Touch</span>
                     </div>
-                    <h2 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Lets Work Together</h2>
+                    <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Lets Work Together</h1>
                     <p className='text-lg  max-w-2xl mx-auto'>Have a project in mind? Lets discuss how we can bring your ideas to reality</p>
                 </div>
 
@@ -99,7 +84,7 @@ const [result, setResult] = React.useState("");
             <div className="grid md:grid-cols-2 gap2">
                 <FadeIn delay={100}>
                     <div className="bg-white/5 border border-white/10 rounded-2xl px-2 py-1">
-                        <form  onSubmit={onSubmit} className='space-y-2 mr-2'>
+                        <form  noValidate onSubmit={handleSubmit} className='space-y-2 mr-2'>
                             <div >
                                 <label htmlFor="name" className='block text-lg font-medium text-white/90 mb-2 text-center'>Name</label>
                                 <input type="text" 
@@ -131,13 +116,13 @@ const [result, setResult] = React.useState("");
                                  placeholder='Please tell me about your project'
                                  onChange={handleChange}></textarea>
                             </div>
-                            <button className='w-full px-2 py-1 bg-gradient-to-r from-green-400/10 to-green-400 text-white font-medium rounded-lg hover:shadow-2xl hover:shadow-green-400/30 transition-all duration-300 flex items-center justify-center gap-2'
-                             type='submit'>
-                                <span className=''>Send Message</span>
+                            <button className='w-full px-2 py-1 bg-gradient-to-r from-green-400/10 to-green-400 text-white font-medium rounded-lg hover:shadow-2xl hover:shadow-green-400/30 transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-60'
+                             type='submit' disabled={isSending}>
+                                <span className=''>{isSending ? 'Sending...' : 'Send Message'}</span>
                                 <Send className='w-5 h-5 group-hover:translate-x-1 transition-transform duration-300'/>
                             </button>
                             {status.message && (
-                                <div className={`p-2 rounded-xl ${status.type === 'success'? 'bg-green-500/10 border border-green-500/20 text-green-400' : 'bg-red-500/10 border border-red-500/20 text-red-400'}`}
+                                <div role='status' className={`p-2 rounded-xl ${status.type === 'success'? 'bg-green-500/10 border border-green-500/20 text-green-400' : 'bg-red-500/10 border border-red-500/20 text-red-400'}`}
                                 >
                                     {status.message}
                                 </div>

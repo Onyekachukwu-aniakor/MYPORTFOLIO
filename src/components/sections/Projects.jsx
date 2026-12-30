@@ -73,7 +73,7 @@ const Projects = () => {
                 My Work
               </span>
             </div>
-            {/* <h2 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Featured Projects</h2> */}
+            <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>Featured Projects</h1>
             <p className='text-lg  max-w-2xl mx-auto'> Showcasing my best works</p>
           </div>
 
@@ -102,8 +102,8 @@ const Projects = () => {
           <div className="relative">
             <div className="overflow-x-auto scroll-smooth snap-x snap-mandatory" ref={scrollContainerRef} >
               <div className="flex gap-2 pb-7">
-                {filteredProjects.map(( project, index)=>(
-                  <div className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] shrink-0 snap-start" key={index.id}>
+                {filteredProjects.map((project)=>(
+                  <div className="w-full md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] shrink-0 snap-start" key={project.id}>
                     <ProjectCard  project={project}/>
 
                   </div>

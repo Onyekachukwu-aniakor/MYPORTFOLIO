@@ -9,7 +9,7 @@ const ProjectCard = ({project}) => {
   return (
     <div className=' group relative border bg-white/5 border-white/10 rounded-2xl overflow-hidden hover:border-green/30 transition-all duration-300'>
       <div className="relative h-64 overflow-hidden">
-        <img src={image} alt={title} className='w-full h-full   object-cover transition-transform duration-700 group-hover:scale-110 ' />
+        <img src={image} alt={title} loading='lazy' className='w-full h-full   object-cover transition-transform duration-700 group-hover:scale-110 ' />
         <div className="absolute inset bg-gradient-to-t from-black via-black/60 to-transparent opacity-80 group-hover:opacity-90 transition-all duration-300" />
         <div className="absolute bottom-8 right-0 flex items-center gap-2">
           {demoUrl && (

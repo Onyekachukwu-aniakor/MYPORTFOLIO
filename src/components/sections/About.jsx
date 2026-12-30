@@ -46,9 +46,9 @@ const About = () => {
                             </div>
                         </FadeIn>
                         <FadeIn delay={100}>
-                            <h2 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>
+                            <h1 className='text-xl lg:text-2xl font-normal leading-tight tracking-tight text-white'>
                                 Crafting digital experience that matters
-                            </h2>
+                            </h1>
                         </FadeIn>
                         <FadeIn delay={200}>
                             <div className="flex flex-col gap-3 leading-relaxed">
