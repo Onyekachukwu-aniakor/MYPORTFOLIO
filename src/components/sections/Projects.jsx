@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react'
 import { projects, categories } from '../../data/projects'
 import {Briefcase, Target,Code2,  ChevronLeft, ChevronRight} from 'lucide-react';
+import { SiWordpress } from 'react-icons/si';
 import ProjectCard from '../ui/ProjectCard';
 import FadeIn from '../animations/FadeIn';
 
@@ -47,6 +48,7 @@ const Projects = () => {
 
   const categoryIcons = {
     'All' : Target,
+    'WordPress': SiWordpress,
     'Full Stack MERN' : Code2,
     'Full Stack PERN': Code2,
     'Full Stack PHP': Code2,

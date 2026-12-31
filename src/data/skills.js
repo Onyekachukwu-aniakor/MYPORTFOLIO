@@ -23,6 +23,13 @@ export const skills = [
         experience : '1+ years'
     },
     {
+        id: 4,
+        name: 'WordPress',
+        icon: 'WordPress',
+        level: 'Advanced',
+        experience : '1+ years'
+    },
+    {
         id: 5,
         name: 'Node.js',
         icon: 'Server',

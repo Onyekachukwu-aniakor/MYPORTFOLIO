@@ -90,6 +90,50 @@ export const projects = [
         //githubUrl: 'http://github.com'
     },
     {
+        id: 1,
+        title : 'Real Estate Website',
+        description: 'Amazing WordPress website for real estate firm & agency',
+        image: '/images2/projects/project11.webp',
+        category: 'WordPress',
+        technologies : ['Essential Real Estate','Kadence', 'Elementor', 'Classic Widgets', 'WP Forms Lite',  'LiteSpeed Cache', 'User Menus' ],
+        //metrics: '40% increase in conversion',
+        demoUrl: 'https://silver-armadillo-511553.hostingersite.com/',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 11,
+        title : 'Food Delivery Shop',
+        description: 'WordPress Ecommerce Food Delivery Shop',
+        image: '/images2/projects/project8.webp',
+        category: 'WordPress',
+        technologies : ['WooCommerce', 'Woostify','Elementor', 'Classic Widgets', 'Variation Swatches', 'Kikote', 'LiteSpeed Cache', 'Contact Form 7','TI Wishlist'],
+        //metrics: '40% increase in conversion',
+        demoUrl: 'https://blue-viper-911221.hostingersite.com/',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 2,
+        title : 'Pharmaceutical Ecommerce Store',
+        description: 'WordPress Ecommerce for pharmaceutical store',
+        image: '/images2/projects/project7.webp',
+        category: 'WordPress',
+        technologies : ['WooCommerce','Blocksy', 'Booster','Elementor', 'Classic Widgets', 'Variation Swatches',  'LiteSpeed Cache', 'Contact Form 7','TI Wishlist' ],
+        //metrics: '40% increase in conversion',
+        demoUrl: 'https://darkviolet-walrus-394609.hostingersite.com/',
+        //githubUrl: 'http://github.com'
+    },
+    {
+        id: 3,
+        title : 'Fashion Store Ecommerce',
+        description: 'WordPress Ecommerce for fashion store',
+        image: '/images2/projects/project6.webp',
+        category: 'WordPress',
+        technologies : ['WooCommerce', 'Woostify','Royal Elementor', 'Classic Widgets', 'Boostify', 'LiteSpeed Cache', 'Contact Form 7','TI Wishlist'],
+        //metrics: '40% increase in conversion',
+        demoUrl: 'https://darkgoldenrod-finch-465885.hostingersite.com/',
+        //githubUrl: 'http://github.com'
+    },
+    {
         id: 4,
         title : 'Unisex Ecommerce Store',
         description: 'MERN stack ecommerce store for men & women',
@@ -170,4 +214,4 @@ export const projects = [
     
 ];
 
-export const categories = ['All','AI Projects','Frontend', 'Full Stack MERN', 'Full Stack PERN', 'Full Stack PHP', ];
+export const categories = ['All','AI Projects','Frontend', 'WordPress', 'Full Stack MERN', 'Full Stack PERN', 'Full Stack PHP', ];

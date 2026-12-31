@@ -10,6 +10,7 @@ const Skills = () => {
 
     const skillCategories ={
         'Frontend Development' : [
+            skills.find((s)=>s.name ==='WordPress'),
             skills.find((s)=>s.name ==='React.js'),
             skills.find((s)=>s.name ==='JavaScript'),
             skills.find((s)=>s.name ==='TypeScript'),

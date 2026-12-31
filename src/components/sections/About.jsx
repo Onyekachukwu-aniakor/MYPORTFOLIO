@@ -1,5 +1,5 @@
 import { Code2, Sparkles, Sparkle, CodeXml, Download } from 'lucide-react'
-import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiCanva, SiVite, SiHtml5,SiPhp, SiLaravel } from 'react-icons/si';
+import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiWordpress, SiCanva, SiVite, SiHtml5,SiPhp, SiLaravel } from 'react-icons/si';
 import { PERSONAL_INFO} from '../../utils/constants';
 import FadeIn from '../animations/FadeIn';
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
@@ -10,6 +10,7 @@ const About = () => {
         {name:'Claude', icon: CodeXml, color:'#61dafb'},
         {name:'Codex', icon: CodeXml, color:'#61dafb'},
         {name:'React.js', icon: SiReact, color:'#61dafb'},
+        {name:'WordPress', icon: SiWordpress, color:{background:'#000', text:'#fff'}},
         {name:'JavaScript', icon: SiJavascript, color:'#3178c6'},
         {name:'Node.js', icon: SiNodedotjs, color:'#339933'},
         {name:'Express.js', icon: SiExpress, color:'#339933'},
@@ -53,7 +54,7 @@ const About = () => {
                             <div className="flex flex-col gap-3 leading-relaxed">
                                 {PERSONAL_INFO.bio}
                                 <p className='py-2 text-base leading-relaxed'>
-                                    I’m confident in frontend and backend development, API integration, and delivering projects on time. I would welcome the opportunity to contribute my skills to your team.
+                                    I’m confident in frontend and backend development, API integration, WordPress customization, and delivering projects on time. I would welcome the opportunity to contribute my skills to your team.
                                 </p>
                                 
                             </div>
