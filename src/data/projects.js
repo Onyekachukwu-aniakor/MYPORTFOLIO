@@ -2,6 +2,15 @@
 
 export const projects = [
     {
+        id: 21,
+        title : 'Ogbako Umu Igbo Dudley',
+        description: 'A live community association website with an admin area for events, photos and members.',
+        image: '/images2/projects/project21.webp',
+        category: 'Full Stack PHP',
+        technologies : ['Laravel-13','React','TypeScript','PostgreSQL','Docker'],
+        demoUrl: 'https://ogbakoumuigbodudley.com',
+    },
+    {
         id: 16,
         title : 'Expense-Tracker ',
         description: 'This project will help companies control spending before it gets out of hand, not after the month closes.',
