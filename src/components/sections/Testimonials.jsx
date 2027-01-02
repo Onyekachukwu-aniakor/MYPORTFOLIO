@@ -1,6 +1,7 @@
 import  { useRef, useState } from 'react'
 import {ChevronLeft, ChevronRight, Quote, Star} from 'lucide-react'
 import { testimonials } from '../../data/testimonials'
+import { ABOUT_STATS } from '../../utils/constants'
 import FadeIn from '../animations/FadeIn'
 
 const Testimonials = () => {
@@ -24,12 +25,6 @@ const Testimonials = () => {
         const newIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
         scrollToIndex(newIndex)
     };
-    const testimonialStats = [
-        {value: '3x', label: 'Faster Delivery'},
-        {value: '2', label: 'Live Community Websites'},
-        {value: '100%', label: 'On-Time Delivery'},
-        {value: '5*', label: 'Average Rating'}
-    ];
   return (
     <section id='testimonials' className='relative py-5 bg-black overflow-hidden'>
         <div className="absolute inset-0 overflow-hidden">
@@ -67,10 +62,10 @@ const Testimonials = () => {
                                                         <div className="bg-black/60 rounded-xl p-0.5 shadow-lg">
                                                             <div className="">
                                                                 <div className="text-xl font-semibold mb-1 text-green-400 ">
-                                                                    {testimonialStats[index]?.value}
+                                                                    {ABOUT_STATS[index]?.value}
                                                                 </div>
                                                                 <div className="text-base font-semibold text-gray-100">
-                                                                    {testimonialStats[index]?.label}
+                                                                    {ABOUT_STATS[index]?.label}
                                                                 </div>
                                                             </div>
                                                         </div>

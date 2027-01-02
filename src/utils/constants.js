@@ -17,7 +17,7 @@ export const SOCILA_LINKS = {
 
 export const STATS = [
     {
-        label : 'Years of  Experience', value : '2+'
+        label : 'Years of Experience', value : '2+'
     },
     {
         label : 'Projects Completed', value : '15+'
@@ -31,16 +31,13 @@ export const STATS = [
 ];
 export const ABOUT_STATS = [
     {
-        label : 'Happy Clients', value : '30+'
-    },
-    {
-        label : 'Code Commits', value : '2k+'
-    },
-    {
-        label : 'Github Stars', value : '70+'
-    },
-    {
         label : 'Live Community Websites', value : '2'
+    },
+    {
+        label : 'Projects Completed', value : '15+'
+    },
+    {
+        label : 'Years of Experience', value : '2+'
     },
 ];
 

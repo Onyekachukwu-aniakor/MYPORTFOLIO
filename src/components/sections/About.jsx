@@ -1,6 +1,6 @@
 import { Code2, Sparkles, Sparkle, CodeXml, Download } from 'lucide-react'
 import { SiReact, SiJavascript,SiNodedotjs,SiGithub, SiTailwindcss,SiExpress,SiRedux, SiPostgresql,SiMongodb, SiWordpress, SiCanva, SiVite, SiHtml5,SiPhp, SiLaravel } from 'react-icons/si';
-import { PERSONAL_INFO} from '../../utils/constants';
+import { ABOUT_STATS, PERSONAL_INFO } from '../../utils/constants';
 import FadeIn from '../animations/FadeIn';
 import RadialGradientBackground from '../backgrounds/RadialGradientBackground';
 
@@ -61,21 +61,6 @@ const About = () => {
 
                         </FadeIn>
                     </div>
-                    <FadeIn delay={300}>
-                        {/* <div className="grid grid-cols-4 gap-1.5">
-                            {ABOUT_STATS.map((stat, index)=>(
-                                <div className="relative" key={index}>
-                                    <div className="absolute -left-3 rounded-full top-0 w-1 h-full bg-gradient-to-b from-green-400 via-emerald-400 to-green-400"></div>
-                                    <div className="text-1xl font-normal mb-2 font-mono">
-                                        {stat.value}
-                                    </div>
-                                    <p className='text-sm text-white leading-snug'>
-                                        {stat.label}
-                                    </p>
-                                </div>
-                            ))}
-                        </div> */}
-                    </FadeIn>
                     <FadeIn delay={400}>
                         <a href={PERSONAL_INFO.resume} download='Onyekachukwu-Aniakor-CV.pdf'
                             className='group inline-flex gap-1 px-2 transition-all duration-300 w-fit items-center bg-white hover:bg-gray-300 text-black rounded-lg py-1.5 tracking-tight'>
@@ -125,18 +110,12 @@ const About = () => {
                             <div className="absolute inset-0 bg-gradient-to-br from-black/10 via-black  to-black/30 rounded-2xl blur-xl opacity-50 group-hover:opacity-75 transition-opacity duration-300"/>
                             <div className="relative bg-black/10 border border-gray-950 rounded-2xl px-2  hover:border-green-600 transition-all duration-300">
                                 <div className="grid grid-cols-3 gap-2 text-center">
-                                    <div >
-                                        <div className="font-bold text-xl mb-0.5">    96%</div>
-                                        <div className="leading-relaxed text-sm">Work Delivery</div>
-                                    </div>
-                                    <div >
-                                            <div className="font-bold text-xl mb-0.5">24/7</div>
-                                            <div className="leading-relaxed text-sm">Support Available</div>
+                                    {ABOUT_STATS.map((stat)=>(
+                                        <div key={stat.label}>
+                                            <div className="font-bold text-xl mb-0.5">{stat.value}</div>
+                                            <div className="leading-relaxed text-sm">{stat.label}</div>
                                         </div>
-                                        <div >
-                                            <div className="font-bold text-xl mb-0.5">Fast</div>
-                                            <div className="leading-relaxed text-sm">Delivery Time</div>
-                                        </div>
+                                    ))}
                                 </div>
                             </div>
                         </div>
