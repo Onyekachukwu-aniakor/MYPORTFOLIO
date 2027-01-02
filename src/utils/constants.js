@@ -26,7 +26,7 @@ export const STATS = [
         label : 'Technologies', value : '14+'
     },
     {
-        label : 'Client Satisfaction', value : '96%'
+        label : 'Live Community Websites', value : '2'
     },
 ];
 export const ABOUT_STATS = [
@@ -40,7 +40,7 @@ export const ABOUT_STATS = [
         label : 'Github Stars', value : '70+'
     },
     {
-        label : 'Client Satisfaction', value : '96%'
+        label : 'Live Community Websites', value : '2'
     },
 ];
 

@@ -26,7 +26,7 @@ const Testimonials = () => {
     };
     const testimonialStats = [
         {value: '3x', label: 'Faster Delivery'},
-        {value: '90%', label: 'Client Satisfaction'},
+        {value: '2', label: 'Live Community Websites'},
         {value: '100%', label: 'On-Time Delivery'},
         {value: '5*', label: 'Average Rating'}
     ];
