@@ -8,7 +8,16 @@ export const projects = [
         image: '/images2/projects/project21.webp',
         category: 'Full Stack PHP',
         technologies : ['Laravel-13','React','TypeScript','PostgreSQL','Docker'],
-        demoUrl: 'https://ogbakoumuigbodudley.com',
+        demoUrl: 'https://www.ogbakoumuigbodudley.com',
+    },
+    {
+        id: 22,
+        title : 'De Achievers Football Club',
+        description: 'A live football club website with an admin site for photos, videos, matches and messages.',
+        image: '/images2/projects/project22.webp',
+        category: 'Full Stack PERN',
+        technologies : ['React','Node.js','Express.js','PostgreSQL'],
+        demoUrl: 'https://www.de-achievers.com',
     },
     {
         id: 16,
